@@ -1,5 +1,5 @@
 def login():
-    username = input("Enter username: ")
+    username = input("Enter newname: ")
     password = input("Enter password: ")
 
     if username == "admin" and password == "1234":
